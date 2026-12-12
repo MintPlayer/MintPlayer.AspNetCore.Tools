@@ -31,7 +31,7 @@ jobs:
       with:
         # Matches global.json. .NET 10 is served from the release/dotnet-10.x line, not by
         # multi-targeting here.
-        dotnet-version: 11.0.100
+        dotnet-version: 11.0.101
 
     - name: Install dependencies
       run: dotnet restore
